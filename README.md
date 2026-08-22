@@ -21,7 +21,7 @@ My focus is not just building fanciful dashboards, but on generating insights th
 When I'm not working with data, I enjoy reading and researching, listening to music and writing. I also enjoy playing brain games.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://faithedache.github.io/)
+### [🏆 Check Out My Full Portfolio Website](https://github.com/FaithEdache)
       
 ## 🔭 What I'm Currently Working On 
 
