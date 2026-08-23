@@ -13,11 +13,11 @@
 </p>
 
 ## 🚀 About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy exploring data, finding the missing piece and asking the necessary "WHY".
+I'm a data analyst passionate about helping businesses make sense of their data. I enjoy exploring data, finding the missing piece and asking the necessary "WHY(s)".
 
 My focus is not just building fanciful dashboards, but on generating insights that YOU need for YOUR BUSINESS GROWTH.
 
-When I'm not working with data, I enjoy reading and researching, listening to music and writing. I also enjoy playing brain games.
+When I'm not working with data, I enjoy reading and researching, listening to music, writing and playing basketball.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 Check Out My Full Portfolio Website](https://github.com/FaithEdache)
